@@ -13,7 +13,7 @@ export default function Footer() {
                         <h3 className="text-white pl-5">
                             &copy;
                             <span className="ml-4 text-purple-500 font-bold">
-                                Blessed Tasela.</span> All right reserved
+                                Blessed Tasela.</span> All rights reserved
                         </h3>
                     </div>
                     <div className="flex justify-center items-center">
